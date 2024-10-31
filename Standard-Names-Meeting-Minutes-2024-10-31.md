@@ -10,7 +10,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, 
+Michael Kavulich, Mike W., Jordan Powers, Dom H., Courtney P., Jesse N., Dustin S., Nate Crossette
 
 ## Standard Names governance
 
@@ -62,3 +62,55 @@ Do we need official guidelines on governance aside from the understanding that e
 ## Notes
 
 
+### Gchat discussion:
+You
+9:31 AM
+https://github.com/ESCOMP/CCPPStandardNames/wiki/Standard-Names-Meeting-Minutes-2024-10-31
+keep
+Pinned
+You
+9:35 AM
+https://docs.google.com/document/d/19VOPWYA6RrFpeLZokmO-wSOLW6qQvZ_t2djDE4HZQoQ/edit?tab=t.0
+Jesse Nusbaumer
+9:44 AM
+yeah no matter what there will always be exceptions
+I think if we can just get most of the names will rule-based constructs and then just have the "outlier" list it would be beneficial
+Dustin Swales - NOAA Federal
+9:45 AM
+agreed
+Dustin Swales - NOAA Federal
+9:53 AM
+energy/heat/momentum flux
+Nate Crossette
+9:55 AM
+Agreed with Courtney, because my feeling was that the energy flux name might make more sense being something like "cumulative_total_energy_flux_at_boundary"
+Jesse Nusbaumer
+10:07 AM
+should we just add descriptions for them?  For example "core_medium" and "surrouding_medium", and then describe what those two different media are?
+Courtney Peverley
+10:07 AM
+i like "surrounding_medium" for sure!
+Dom Heinzeller
+10:09 AM
+the more I hear, the more I tend to agree with Mike K that the "state medium" needs to be part of the base name
+Nate Crossette
+10:10 AM
+actually, BTW, I'm wrong, velocity is a 'state medium'
+Dom Heinzeller
+10:11 AM
+in this case, either dry_air_pressure or pressure_of_dry_air
+Jesse Nusbaumer
+10:12 AM
+I am pretty sure it is supposed to be delta-p for a given model layer
+Dustin Swales - NOAA Federal
+10:13 AM
+^This
+Jordan Powers
+10:19 AM
+Ah. Sounds like the term is for other contexts than synoptic analysis.  OK.
+Nate Crossette
+10:23 AM
+I'm going to need to drop off for another meeting. Thanks for including me!
+Jesse Nusbaumer
+10:25 AM
+That's a good point, flip it to horizontal_air_streamfunction?
