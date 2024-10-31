@@ -44,6 +44,8 @@ Do we need official guidelines on governance aside from the understanding that e
 5. Decide what variables should and should not be standard names
   - Do not include "flag" variables (boolean)
 
+6. Should Standard Names include constants, or should this be a separate standard?
+
 ## GitHub issues/PRs
 **Standard names ([issues](https://github.com/ESCOMP/CCPPStandardNames/issues), [PRs](https://github.com/ESCOMP/CCPPStandardNames/pulls), [discussions](https://github.com/ESCOMP/CCPPStandardNames/discussions))**
 
