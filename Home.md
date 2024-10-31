@@ -1,3 +1,3 @@
 Welcome to the Standard Names wiki!
 
-- [Meeting notes]
+- [Meeting notes](https://github.com/ESCOMP/CCPPStandardNames/wiki/Meeting-notes)
