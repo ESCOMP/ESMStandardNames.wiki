@@ -46,6 +46,8 @@ Do we need official guidelines on governance aside from the understanding that e
 
 6. Should Standard Names include constants, or should this be a separate standard?
 
+7. Develop an automated script that generates the entire possible list based on specified rules and base names
+
 ## GitHub issues/PRs
 **Standard names ([issues](https://github.com/ESCOMP/CCPPStandardNames/issues), [PRs](https://github.com/ESCOMP/CCPPStandardNames/pulls), [discussions](https://github.com/ESCOMP/CCPPStandardNames/discussions))**
 
