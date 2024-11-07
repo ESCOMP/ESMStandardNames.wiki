@@ -24,6 +24,7 @@ We should stand up a group containing at least one member from each group using 
 These members can meet bi-weekly as needed to discuss updates to the standard names, rules, and other Standard Names topics.
 
 Do we need official guidelines on governance aside from the understanding that everyone gets a seat at the table if they wish?
+**At the very least we need rules on PR reviews and merging**
 
 ## Standard Names rules
 
