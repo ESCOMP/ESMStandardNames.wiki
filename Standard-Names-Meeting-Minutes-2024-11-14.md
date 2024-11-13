@@ -49,17 +49,36 @@ Do we need official guidelines on governance aside from the understanding that e
     - In atmospheric chemistry, it is assumed "with respect to *all other constituents*"
   - Our current rules don't even explicitly say that a mixing ratio is wrt to air, or dry air, or anything by default.
 
-5. Decide what units to support
+5. "Longwave" and "shortwave"
+  - Currently not defined, and could lead to disagreements based on different definitions
+    - Longwave
+      - Synonym for infrared?
+      - Specifically the thermal emission spectrum?
+      - Some other wavelength range? >400nm?
+    - Shortwave
+      - Synonym for UV?
+      - UV + Visible?
+      - Specifically the solar emission spectrum?
+      - Some other wavelength range? <400nm?
+  - Define or disallow? Or allow only in reference to a particular type of radiation scheme?
+    - I lean towards the last option.
+  - Continuing down the rabbit hole, what about existing "allowed" terms...none of these are strictly defined
+    - infrared
+    - near-infrared
+    - visible
+    - ultraviolet
+
+6. Decide what units to support
   - https://github.com/ESCOMP/CCPPStandardNames/issues/63
   - This is different from any restrictions that CCPP framework wants to make on the acceptable units
   - Should we try to list supported units, or just say "SI units and geometric combinations thereof are permitted" at the top of the units table?
 
-6. Decide what variables should and should not be standard names
+7. Decide what variables should and should not be standard names
   - "flag" variables (some boolean, some integer)?
     - If flags are included, how to name them? We currently have "flag_for_", "control_for_", "identifier_for_", "do_" and maybe others
   - scheme-specific tuning coefficients
 
-7. Should Standard Names include constants, or should this be a separate standard?
+8. Should Standard Names include constants, or should this be a separate standard?
 
 
 ## GitHub issues/PRs
