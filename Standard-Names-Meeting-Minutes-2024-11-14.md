@@ -1,0 +1,86 @@
+## Agenda
+
+- [Standard Names governance](#Standard-Names-governance)
+- [Standard Names rules](#Standard-Names-rules)
+- [GitHub issues/PRs](#GitHub-issuesPRs)
+- [New items](#New-items-for-discussion)
+- [Other issues needing discussion](#other-issues-needing-discussion)
+- [notes](#meeting-notes)
+
+***
+Attendees: 
+Michael Kavulich,
+
+## Standard Names governance
+
+We should stand up a group containing at least one member from each group using (or considering using) Standard Names
+ - NCAR/CGD
+ - NOAA/DTC
+ - JCSDA
+ - NRL
+ - ???
+
+These members can meet bi-weekly as needed to discuss updates to the standard names, rules, and other Standard Names topics.
+
+Do we need official guidelines on governance aside from the understanding that everyone gets a seat at the table if they wish?
+**At the very least we need rules on PR reviews and merging**
+
+## Standard Names rules
+
+1. Latest rules updates:
+   - Created a branch ``release/v1`` for this work to occur on
+   - PR with last meeting's changes plus more open: https://github.com/ESCOMP/CCPPStandardNames/pull/85
+   - Next round of changes for discussion started in a new google doc
+     - [Standard Names Rules v2](https://docs.google.com/document/d/19ysUCWDhv53W8fQbElW7opr_1Pm7ck95QRUyKM_qy4E/edit)
+
+2. We should rename the repository to remove CCPP from the name
+  - Seems like something more descriptive than "Standard Names" should be used
+  - "Earth System Standard Names"?
+
+3. What is "air"?
+  - I promise this is an important question
+  - Does it include CO2? Does it include trace gases? Does it include all trace gases, or just well-mixed gases?
+    - https://www.noaa.gov/jetstream/atmosphere 
+  - Is it an assumed composition? Can we use the same "air" variables in the troposphere as the ionosphere?
+
+4. Questions about mixing ratios
+  - Here there seems to be [a conflict between meteorology and atmospheric chemistry](https://en.wikipedia.org/wiki/Mixing_ratio#In_atmospheric_chemistry_and_meteorology)
+    - In meteorology, it is assumed "with respect to dry air" (typically water vapor)
+    - In atmospheric chemistry, it is assumed "with respect to *all other constituents*"
+  - Our current rules don't even explicitly say that a mixing ratio is wrt to air, or dry air, or anything by default.
+
+5. Decide what units to support
+  - https://github.com/ESCOMP/CCPPStandardNames/issues/63
+  - This is different from any restrictions that CCPP framework wants to make on the acceptable units
+  - Should we try to list supported units, or just say "SI units and geometric combinations thereof are permitted" at the top of the units table?
+
+6. Decide what variables should and should not be standard names
+  - "flag" variables (some boolean, some integer)?
+    - If flags are included, how to name them? We currently have "flag_for_", "control_for_", "identifier_for_", "do_" and maybe others
+  - scheme-specific tuning coefficients
+
+7. Should Standard Names include constants, or should this be a separate standard?
+
+
+## GitHub issues/PRs
+**Standard names ([issues](https://github.com/ESCOMP/CCPPStandardNames/issues), [PRs](https://github.com/ESCOMP/CCPPStandardNames/pulls), [discussions](https://github.com/ESCOMP/CCPPStandardNames/discussions))**
+
+ - [Reconsideration of Add four wind CF variables #73? #77](https://github.com/ESCOMP/CCPPStandardNames/issues/77)
+
+ - [Update wind derivative/integral names #78](https://github.com/ESCOMP/CCPPStandardNames/pull/78)
+
+ - [Update StandardNamesRules.rst: add _due_to_planetary_boundary_layer #80](https://github.com/ESCOMP/CCPPStandardNames/pull/80)
+
+## Action items
+
+ - Continue iterating on rules document, open PRs to v1 branch as needed
+
+ - Develop an automated script that generates the entire possible list based on specified rules and base names
+
+## Other issues needing discussion
+
+## Notes
+
+
+**Full Discussion**
+
