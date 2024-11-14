@@ -100,6 +100,8 @@ Do we need official guidelines on governance aside from the understanding that e
 
  - Develop an automated script that generates the entire possible list based on specified rules and base names
 
+ - Make "announcement" discussion about rename and overhaul
+
 ## Other issues needing discussion
 
 ## Notes
