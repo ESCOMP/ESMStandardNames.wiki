@@ -109,3 +109,71 @@ Do we need official guidelines on governance aside from the understanding that e
 
 **Full Discussion**
 
+** gchat **
+
+You
+9:29 AM
+https://github.com/ESCOMP/CCPPStandardNames/wiki/Standard-Names-Meeting-Minutes-2024-11-14
+keep
+Pinned
+Dom Heinzeller
+9:36 AM
+ESM Standard Names (Earth System Modeling)
+Jesse Nusbaumer
+9:36 AM
+I think "EarthSystemStandardNames" is fine, or "EarthSystemModelStanrdNames"
+ESM Standard Names works for me to.
+Dom Heinzeller
+9:40 AM
+https://github.com/JCSDA/spack-stack/blob/develop/project_charter.md
+Dom Heinzeller
+9:42 AM
+brb
+You
+9:42 AM
+https://docs.google.com/document/d/1h5PeHk_efVrZvqfBO2ZexY-UREwwdlbfcvrvz_s3f2A/edit?tab=t.0
+Jesse Nusbaumer
+9:45 AM
+This is a great start, thanks Michael!
+Dustin Swales - NOAA Federal
+9:51 AM
+I agree with Courtney here, but see the value of having them
+Dustin Swales - NOAA Federal
+9:55 AM
+https://github.com/NCAR/ccpp-framework/blob/main/scripts/metavar.py#L34
+^These are no touchy by the dictionary. Correct?
+Dom Heinzeller
+10:00 AM
+I like it, just a lot of changes and even longer names
+Dom Heinzeller
+10:04 AM
+Dustin, do you want to talk about what we discussed the other day?
+Jesse Nusbaumer
+10:09 AM
+The mixture of gases that make up the fluid medium of the atmosphere?
+Dustin Swales - NOAA Federal
+10:11 AM
+air = well mixed major contributors
+What is temperature in the ionosphere?
+Jesse Nusbaumer
+10:12 AM
+high
+ba-dum-ts
+but also true because the thermosphere
+You
+10:16 AM
+No love for Argon
+Jesse Nusbaumer
+10:18 AM
+From a dycore point-of-view the things that matter are those that can meaningfully impact the gas constant (basically)
+Dustin Swales - NOAA Federal
+10:20 AM
+shared misery
+Dom Heinzeller
+10:20 AM
+By default, mixing_ratio refers to mass mixing ratios. The long name should explicitly specify that it refers to the mass mixing ratio. Mass mixing ratios should contain information regarding with respect to what quantity they are defined, and options are wrt_dry_air, wrt_moist_air, or wrt_moist_air_and_condensed_water, where moist_air refers to dry air plus vapor and moist_air_and_condensed_water refers to dry air plus vapor and hydrometeors. Use of specific_humidity should be avoided as there
+is no consensus on whether it refers to mixing_ratio_of_water_vapor_wrt_moist_air or mixing_ratio_of_water_vapor_wrt_moist_air_and_condensed_water. total_water can be used to designate water in every form, i.e. water vapor plus condensed water.
+Jesse Nusbaumer
+10:33 AM
+could we give official wavenumber bandwidths for the more specific sectiosn below?  E.g. Visible versus UV?
+sectiosn = section*
