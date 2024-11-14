@@ -9,7 +9,7 @@
 
 ***
 Attendees: 
-Michael Kavulich,
+Jordan Powers, Michael Kavulich, Jesse Nusbaumer, Dom Heinzeller, RhaeSung Kim, Soren Rasmussen, Dustin Swales, Courtney Peverley, Michael Waxmonsky
 
 ## Standard Names governance
 
@@ -105,9 +105,62 @@ Do we need official guidelines on governance aside from the understanding that e
 ## Other issues needing discussion
 
 ## Notes
-
-
-**Full Discussion**
+**Standard Names**
+- Michael K opened PR #85 with updates (rule changes, clarification) from last time
+  - People should look at it/iterate
+- Michael K created a branch (release/v1) for further work to occur on
+- Change repo name to remove “CCPP”
+  - Michael K proposed Earth System Standard Names
+  - Dom & Jesse - ESM (Earth System Modeling) Standard Names
+  - Jordan proposes listing out the candidates somewhere
+    - Michael K to put them here (new rules document)  - https://docs.google.com/document/d/19ysUCWDhv53W8fQbElW7opr_1Pm7ck95QRUyKM_qy4E/edit?tab=t.0#heading=h.vf7w5h6fu1hm 
+  - Jesse - should still document what the names are used for (e.g. new standard names can’t break these) - JEDI, CCPP
+    - Michael K to include in introductory paragraph
+  - Dom - should announce it widely & document clearly
+    - Example: https://github.com/JCSDA/spack-stack/blob/develop/project_charter.md 
+- Michael K working on list of base standard names
+  - https://docs.google.com/document/d/1h5PeHk_efVrZvqfBO2ZexY-UREwwdlbfcvrvz_s3f2A/edit?tab=t.0 
+  - PLEASE TAKE A LOOK & OFFER COMMENTS, especially base names section
+  - Only included names that appeared more than once (will also probably contain one-off names in the future)
+  - Few cases where we need to pick a version
+    - Or do we allow synonyms?
+      - Courtney: synonyms seem non-ideal to code up
+      - Jesse: also, synonyms also end up being not actually synonymous scientifically
+      - Decision: no synonyms!
+- Dom - is it “air_” or “of_air”
+  - Michael - would kind of include both. Base names that include “air_” are OK, but other ones would be “of_air”
+  - What about “surface_” vs “of_surface”?
+    - Dom & Jesse - recall it should be “at_surface”
+- Dimensions - will likely end up being a separate section because capgen is picky about dimension variables!
+  - Jesse - we should explain where/when to use horizontal_loop_extent vs horizontal_dimension
+  - Michael K - should these variables have “ccpp_”?
+    - Jesse - probably, but would be a bit of a lift
+  - How do we document these in a “general” way? Should these reserved variables have a prefix option? ccpp_ ? esmf_ ?
+  - Will discuss at a future meeting
+- Constants - include as base names?
+- Re-organize! GFS-specific sections not useful for other components
+  - Dom & Dustin have been discussing organization of typedefs for MPAS
+    - Don’t need to have all the data containers now that they’re using contiguous data in UFS
+    - Can remove data container references from GFS variables
+- What is air?
+  - Michael K - Can we just use “air” or does there always need to be a qualifier?
+  - Jesse - just specifying dry air or not is sufficient
+    - Up to model to adjust quantities relative to that
+    - Would get complicated for exoplanets
+  - Jesse: “The mixture of gases that make up the fluid medium of the atmosphere”
+  - Dustin: “air = well mixed major contributors”
+    - Major constituents + CO2 + methane
+  - Up to host model to determine what “air” is composed of
+  - Jesse - from dycore’s perspective, what matters are those that can meaningfully impact the gas constant
+- Mixing ratios - current rules are ambiguous?
+  - Meteorology: wrt dry air
+  - Atmospheric chemistry: wrt all other constituents
+  - Jesse - leans towards no default; have to specify
+  - Do we need another suffix option - “wrt_all_other_constituents”? 
+    - Michael K to add example in the documentation
+- Longwave and shortwave - definition?
+  - Dustin: longwave covers spectrum emissions of the earth (infrared/near-ir); shortwave covers spectrum from sun (visible, uv)
+  - The specific bands are dependent on the composition of the atmosphere (could differ on other planets)
 
 ** gchat **
 
