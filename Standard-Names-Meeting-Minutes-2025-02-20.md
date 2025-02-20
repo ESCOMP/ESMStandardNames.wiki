@@ -17,6 +17,7 @@ Michael Kavulich,
    - Done!
 
  - Continue iterating on rules document, open PRs to v1 branch as needed
+   - Latest PR: https://github.com/ESCOMP/ESMStandardNames/pull/87
 
  - Develop an automated script that generates the entire possible list based on specified rules and base names
 
@@ -42,48 +43,7 @@ These members can meet regularly as needed to discuss updates to the standard na
 
 ## Standard Names rules
 
-0. Rules on PR reviews and merging
 
-1. Latest rules updates:
-   - Created a branch ``release/v1`` for this work to occur on
-   - PR with last meeting's changes plus more open: https://github.com/ESCOMP/CCPPStandardNames/pull/85
-   - Next round of changes for discussion started in a new google doc
-     - [Standard Names Rules v2](https://docs.google.com/document/d/19ysUCWDhv53W8fQbElW7opr_1Pm7ck95QRUyKM_qy4E/edit)
-
-2. We should rename the repository to remove CCPP from the name
-  - Seems like something more descriptive than "Standard Names" should be used
-  - "Earth System Standard Names"?
-
-3. What is "air"?
-  - I promise this is an important question
-  - Does it include CO2? Does it include trace gases? Does it include all trace gases, or just well-mixed gases?
-    - https://www.noaa.gov/jetstream/atmosphere 
-  - Is it an assumed composition? Can we use the same "air" variables in the troposphere as the ionosphere?
-
-4. Questions about mixing ratios
-  - Here there seems to be [a conflict between meteorology and atmospheric chemistry](https://en.wikipedia.org/wiki/Mixing_ratio#In_atmospheric_chemistry_and_meteorology)
-    - In meteorology, it is assumed "with respect to dry air" (typically water vapor)
-    - In atmospheric chemistry, it is assumed "with respect to *all other constituents*"
-  - Our current rules don't even explicitly say that a mixing ratio is wrt to air, or dry air, or anything by default.
-
-5. "Longwave" and "shortwave"
-  - Currently not defined, and could lead to disagreements based on different definitions
-    - Longwave
-      - Synonym for infrared?
-      - Specifically the thermal emission spectrum?
-      - Some other wavelength range? >400nm?
-    - Shortwave
-      - Synonym for UV?
-      - UV + Visible?
-      - Specifically the solar emission spectrum?
-      - Some other wavelength range? <400nm?
-  - Define or disallow? Or allow only in reference to a particular type of radiation scheme?
-    - I lean towards the last option.
-  - Continuing down the rabbit hole, what about existing "allowed" terms...none of these are strictly defined
-    - infrared
-    - near-infrared
-    - visible
-    - ultraviolet
 
 6. Decide what units to support
   - https://github.com/ESCOMP/CCPPStandardNames/issues/63
@@ -121,6 +81,27 @@ These members can meet regularly as needed to discuss updates to the standard na
 6. Should Standard Names include constants, or should this be a separate standard?
 
 7. Develop an automated script that generates the entire possible list based on specified rules and base names
+
+8. Character set: ASCII or larger UNICODE? https://github.com/ESCOMP/ESMStandardNames/pull/87#discussion_r1884642816
+
+9. The use of "coupling" and "coupled" in variable names is ambiguous and problematic. https://github.com/ESCOMP/ESMStandardNames/pull/87#discussion_r1884645079
+
+10. New and standardization of existing abbreviations https://github.com/ESCOMP/ESMStandardNames/pull/87#discussion_r1884643789
+  - MYNN
+  - MYJ
+  - vis (visible)
+
+11. Case insensitivity? https://github.com/ESCOMP/ESMStandardNames/pull/87#discussion_r1884644106
+
+12. Defining units? https://github.com/ESCOMP/ESMStandardNames/pull/87#discussion_r1898068099 https://github.com/ESCOMP/ESMStandardNames/pull/87#discussion_r1948234344
+
+13. Definition of "weight" https://github.com/ESCOMP/ESMStandardNames/pull/87#discussion_r1900158329
+
+0. Rules on PR reviews and merging
+
+## To-do/Action items
+
+ - Include definition of air
 
 ## GitHub issues/PRs
 **Standard names ([issues](https://github.com/ESCOMP/CCPPStandardNames/issues), [PRs](https://github.com/ESCOMP/CCPPStandardNames/pulls), [discussions](https://github.com/ESCOMP/CCPPStandardNames/discussions))**
