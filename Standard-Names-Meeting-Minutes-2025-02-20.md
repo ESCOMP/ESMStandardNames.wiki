@@ -119,6 +119,37 @@ These members can meet regularly as needed to discuss updates to the standard na
 ## Other issues needing discussion
 
 ## Notes
-
-
-
+- Second rules update
+  - Michael K to ping Steve G to resolve his comments
+- Character set (ASCII or more?)
+  - Fortran standard is subset of ASCII (alpha-numeric, dash, underscore)
+  - Python parsers in the framework throws error with non-ASCII characters
+  - Jesse: Jerome added chemical species; IUPAC names can be long names (rather than the chemical formula)
+  - Decision to stick to ASCII
+- Use of “for_coupling” and “for_coupled_process” in variable names?
+  - Need copy to distinguish the one that’s going to the coupler
+  - Jesse votes “for_surface_coupling” for specificity
+  - Michael - doesn’t matter that it’s “for coupling”, just matters that it can’t be touched
+    - Jesse - maybe “after_physics” or something?
+    - Cheryl - maybe “before_coupling” or “after_coupling”
+      - Jesse - need to specify what type of coupling
+  - Dom - something in the metadata that describes the process it’s used for?
+  - We’ll stick with “for_coupler” for now and expand from there
+  - Still have the situation Cheryl is encountering - wanting to “save” a variable BEFORE coupling to use it after coupling
+    - Could end up being “before_ccpp_group” or “after_ccpp_group” or something like that
+  - New and standardization of existing abbreviations/acronyms
+    - Need to have the “valid” abbreviations included in the rules
+    - Jesse - should be spelled out somewhere
+      - Michael K - full name in long name; acronym in standard name
+- Existing rule is that we have case insensitivity (mirroring fortran standard)
+  - Dustin has fix incoming that will make things case-insensitive
+- Specific units for generic names?
+  - Should we have units for everything? Including these that aren’t meant to be used on their own?
+  - Do we even need to include units because of unit converters?
+    - Dom - yes, unit conversions are computationally costly, can introduce unexpected errors; is good to have “preferred” units
+    - Jesse - having units also helps a user “parse” what the standard name means
+  - Will include “preferred units” in every section
+- Definition of “weight”
+  - Are we ever going to use “weight” to refer to mass * acceleration?
+    - Not likely, but still might be confusing?
+  - General consensus for using “scaling_factor” instead “weight”
