@@ -33,11 +33,12 @@ We should stand up a group containing at least one member from each group using 
  - NOAA/DTC
    - Many present
  - JCSDA
-   - Potential POC?
+   - Contact François Hebert (Interface team lead)
  - NRL
    - Dom
    - Sue Chen (suggestion from Ligia)
- - ???
+ - NORESM?
+   - Steve?
 
 These members can meet regularly as needed to discuss updates to the standard names, rules, and other Standard Names topics.
 
