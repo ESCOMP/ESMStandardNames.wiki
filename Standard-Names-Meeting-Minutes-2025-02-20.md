@@ -9,7 +9,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, 
+Michael Kavulich, Cheryl Craig, RhaeSung Kim, Jordan Powers, Jesse Nussbaumer, Courtney Peverley, Dustin Swales, Dom Heinzeller
 
 ## Action items from last time
 
