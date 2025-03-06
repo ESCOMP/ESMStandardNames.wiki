@@ -56,30 +56,24 @@ Opened issues that were brought up in the last PR and not resolved:
  - [Include more information on the role of "units" #94](https://github.com/ESCOMP/ESMStandardNames/issues/94)
  - [Define and include more standard abbreviations in the list of Acronyms, Abbreviations, and Aliases #95](https://github.com/ESCOMP/ESMStandardNames/issues/95)
  - [Inclusion of "specific humidity" in long_name entries, yea or nay? #97](https://github.com/ESCOMP/ESMStandardNames/issues/97)
+ - [Use of _for_coupling suffix to indicate variables needed for coupling](https://github.com/ESCOMP/ESMStandardNames/issues/99)
 
 
-7. Decide what variables should and should not be standard names
+1. Decide what variables should and should not be standard names
   - "flag" and "index" variables (some boolean, some integer)?
+    - From the notes, it sounds like we had previously considered not including "flag" variables (boolean)
+    - For CCPP, could these variables be packaged into a constituents object?
+    - For other use-cases, 
     - Currently (with "index" variables) represent approximately **half** (!!) of all standard names, and many have questionable value for inter-component functionality
     - If flags are included, how to name them? We currently have "flag_for_", "control_for_", "identifier_for_", "do_", and some have no qualifier at all!
   - scheme-specific tuning coefficients/weights
   - scheme-specific bins (e.g. GOCART aerosols)
 
-
-8. Should Standard Names include constants, or should this be a separate standard?
+2. Should Standard Names include constants, or should this be a separate standard?
   - Should we include definitions, or just the names? Should the names be base names? (probably)
 
-1. We should decide which rules need updating and update them accordingly. Might be best to make a first pass before inviting a larger group to keep the discussion tight.
- - I had started a PR but I decided a Google doc is a much better place to iterate for a complex set of proposed changes (also allows for easier comments/discussion)
- - [Standard Names Rules](https://docs.google.com/document/d/19VOPWYA6RrFpeLZokmO-wSOLW6qQvZ_t2djDE4HZQoQ/edit?usp=sharing)
-
-5. Decide what variables should and should not be standard names
-  - We had previously discussed not including "flag" variables (boolean)
-  - For CCPP, could they be packaged into a constituents object? 
-
-7. Develop an automated script that generates the entire possible list based on specified rules and base names
-
-9. The use of "coupling" and "coupled" in variable names is ambiguous and problematic. https://github.com/ESCOMP/ESMStandardNames/pull/87#discussion_r1884645079
+3. Develop an automated script that generates the entire possible list based on specified rules and base names
+ - Is this still a road we want to go down?
 
 ## To-do/Action items
 
@@ -89,19 +83,3 @@ Opened issues that were brought up in the last PR and not resolved:
 ## Other issues needing discussion
 
 ## Notes
-
-- Use of “for_coupling” and “for_coupled_process” in variable names?
-  - Need copy to distinguish the one that’s going to the coupler
-  - Jesse votes “for_surface_coupling” for specificity
-  - Michael - doesn’t matter that it’s “for coupling”, just matters that it can’t be touched
-    - Jesse - maybe “after_physics” or something?
-    - Cheryl - maybe “before_coupling” or “after_coupling”
-      - Jesse - need to specify what type of coupling
-  - Dom - something in the metadata that describes the process it’s used for?
-  - We’ll stick with “for_coupler” for now and expand from there
-  - Still have the situation Cheryl is encountering - wanting to “save” a variable BEFORE coupling to use it after coupling
-    - Could end up being “before_ccpp_group” or “after_ccpp_group” or something like that
-  - New and standardization of existing abbreviations/acronyms
-    - Need to have the “valid” abbreviations included in the rules
-    - Jesse - should be spelled out somewhere
-      - Michael K - full name in long name; acronym in standard name
