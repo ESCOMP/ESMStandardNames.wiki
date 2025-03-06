@@ -10,7 +10,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, 
+Jordan Powers, Cheryl Craig, Michael Kavulich, Jesse Nusbaumer, Grant Firl, Courtney Peverley, Soren Rasmussen, Dom Heinzeller
 
 ## PRs and Issues for main branch
 
@@ -83,3 +83,35 @@ Opened issues that were brought up in the last PR and not resolved:
 ## Other issues needing discussion
 
 ## Notes
+- #96 - versioning?
+  - Michael K proposes waiting for the dust to settle before official version 1
+  - v0.2.0 vs v1.0.0?
+    - Jesse votes 0.2.0, general agreement on that
+  - No official use of the existing “v1” in XML
+- Automated list generation based on rules/base names
+  - Jesse - add script to check validity of proposed standard name instead?
+    - Michael K - not all inclusions are listed; would need more fine-grained breakdown of the names
+    - Jesse - not part of the CI, but something that we could run to validate things from our perspective
+    - Jesse to open an issue
+- Michael K started document describing governance and procedures for the standard names
+- New issues
+  - #90 - define or disambiguate “nonphysics”
+    - Dom - when we started creating tendencies from physics, we had total tendencies and also due to other processes; decided to output the leftover as “nonphysics”
+      - Not necessary because it can be derived from other values
+  - #93 - Expand on long_name descriptions for base names
+    - Grant - long names are context sensitive (can change whether in physics scheme or dycore; maybe we don’t have long names in the dictionary?
+    - Courtney - maybe we change “long_name” to “description” or “comment” (or something) in the dictionary? To avoid overlap of verbiage w/ metadata
+      - Michael K - more discussion needed on what we call it
+        - Might want “description” field AND “comment” field
+        - Apparently we already have a “comment” field! (at least for “section”s)
+  - #94 - include more information on the role of “units”
+    - Right now, the format of the standard names dictionary is that all the entries have “type” element that includes info about “kind” and “units”
+      - Some don’t make sense to have units (ex. total_water)
+      - Pull those out into their own section?
+    - Dom - having these “standard name components” still called “standard_name=” is confusing
+    - If combination of components is what decides the units, what do we do?
+      - Theoretically, can piece those together (tendency = “s-1”, etc)?
+      - Could get overly complicated
+  - #97 - inclusion of “specific humidity” in long_name entries?
+    - Courtney - maybe switch up the language like end with “(sometimes referred to as specific_humidity)”
+      - Michael K proposed in issue
