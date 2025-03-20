@@ -10,7 +10,7 @@
 
 ***
 Attendees: 
-Michael Kavulich,
+Michael Kavulich, Cheryl Craig, Jesse Nusbaumer, Dom Heinzeller, Jordan Powers, Soren Rasmussen, Courtney Peverley, Grant Firl
 
 ## PRs and Issues for main branch
 
@@ -76,3 +76,32 @@ Opened issues that were brought up in the last PR and not resolved:
 ## Other issues needing discussion
 
 ## Notes
+- Tag for JEDI stable version (#96)
+  - Michael to create v0.2.0 tag (71d9a92 hash)
+- Changes after rename of repo (#98)
+  - Waiting on Steve G re-review
+  - Michael K to respond to Dom’s comments
+- Michael working in branch on: #91, #92, #93
+  - Will start using “description” or “comment” instead of “long_name”
+    - ONLY for standard names repo (won’t change long_name in metadata)
+    - Don’t want confusion about there being a required “long_name” for metadata
+- Governance document
+  - Michael seeking comments/suggestions
+- flag/index variables - should these be in the dictionary? How to name them?
+  - Jesse - likes it when the name is ~ a statement (like “is_mpi_root” or “do_radiation”) - makes it easier to understand what “true” or “false” means
+  - Keep flag variables in a different section? (not physical quantities)
+    - Jesse agrees
+    - Michael K to separate into different section and then we can discuss how to go about the names/rules
+      - Cheryl - also would be nice to sub-categorize into the classes - “control_for”, “do”, etc
+- Courtney - could maybe do forks with full standard names for individual hosts
+  - But enables divergence and is hard to maintain…
+- Scheme-specific tuning coefficients/weights and bin variables (e.g. GOCART aerosols)
+  - Maybe another section(s)?
+- Constants
+  - Cheryl - should be included; could be separate section
+  - Jesse - should agree upon value as well?
+    - https://github.com/ICAMS-US/PhysicalConstantsDictionary
+      - Grant - these are sets of constants defined for various use cases (but we might want to be consistent with them in regards to naming)
+- Michael to put out feelers to establish new meeting time for standard name discussions
+
+
