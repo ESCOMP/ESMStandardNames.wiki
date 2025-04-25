@@ -10,7 +10,7 @@
 
 ***
 Attendees: 
-Michael Kavulich, Jesse Nusbaumer, Dom Heinzeller, Dustin Swales, Dan Rosen, Francois Hebert
+
 
 ## Meet the committee members
 
