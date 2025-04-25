@@ -14,7 +14,7 @@ Michael Kavulich, Jesse Nusbaumer, Dom Heinzeller, Dustin Swales, Dan Rosen, Fra
 
 ## Meet the committee members
 
-Eventually we would like to have at least two members per group: one primary and one or more alternates that can attend if the primary is unable. The idea is that every meeting would have at least one representative from each group.
+Eventually we would like to have at least two members per group: one primary and one or more alternates that can attend if the primary is unable. The idea is that every meeting would have at least one representative from each group (alternates would only need to attend if the primary is absent).
 
  - NCAR/CGD
    - CESM/SIMA
