@@ -44,4 +44,8 @@ Review [draft governance document](https://docs.google.com/document/d/1zEgu7soTu
  - https://github.com/ESCOMP/ESMStandardNames/pulls
  - https://github.com/ESCOMP/ESMStandardNames/issues
 
+## Other items for discussion
+
+ - Decide on regular meeting time
+
 ## Notes
