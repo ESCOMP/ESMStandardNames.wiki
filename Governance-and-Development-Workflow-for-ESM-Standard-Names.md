@@ -10,7 +10,7 @@ The ESM Standard Names governance committee is made up of members representing e
 
 Primary: Michael Kavulich
 
-Alternate(s):
+Alternate(s): Dom Heinzeller, Jesse Nusbaumer
 
 #### CCPP/NEPTUNE
 
