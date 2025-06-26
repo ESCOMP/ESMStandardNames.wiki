@@ -9,21 +9,25 @@ The ESM Standard Names governance committee is made up of members representing e
 #### Code manager(s)
 
 Primary: Michael Kavulich
+
 Alternate(s):
 
 #### CCPP/NEPTUNE
 
 Primary: Dom Heinzeller
+
 Alternate(s): Matus Martini
 
 #### CCPP/SIMA
 
 Primary: Jesse Nusbaumer
+
 Alternate(s): Courtney Peverley
 
 #### CCPP/UFS and SCM
 
 Primary: Dustin Swales
+
 Alternate(s): Michael Kavulich
 
 #### ESMF/NUOPC
@@ -34,6 +38,7 @@ Alternate(s): Ann Tsay
 #### JEDI/JCSDA
 
 Primary: Steven Vahl
+
 Alternate(s): François Hebert
 
 ## Meetings
