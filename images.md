@@ -1,0 +1,1 @@
+<img width="1153" height="580" alt="annotated image detailing some of the terminology in Standard Names rules document" src="https://github.com/user-attachments/assets/9ebd87a5-9b02-4ee0-b995-81e24cda4c64" />
